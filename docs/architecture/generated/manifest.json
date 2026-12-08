@@ -1,8 +1,8 @@
 {
-  "floorplan": "0.8.2",
+  "floorplan": "0.25.1",
   "inputs": {
     "floorplan.config.json": "6ef01c7957fd2eb874c967a1cd4c108e89cd0e1d0b246816c6ace179dc4b4516",
-    "kit/spec.c4": "59491868eda1db988f78dc28af027ba771ea3569262a3a547b5c87233dad0baa",
+    "kit/spec.c4": "c5e8072dc359300697dc2ee33a137439aff77e1ffca449ac1e57d62a69618544",
     "model/model.c4": "5509b160e607e64b3679ef933ee34e844ec08b311e2ee80a59af3aacf13e2280",
     "model/scan/links.c4": "44c882556a35c432e5f2de415fd527c0778f6f5bc2d380a7fbabff82531ef092",
     "model/scan/logos.c4": "d4c5220c6a0b2485ff46e8809d70f0b3ee9db778f0bf93ea7c542e417ddf9e9a",
@@ -19,7 +19,7 @@
     "generated/png/containers.png": "aa2f511463712b39e7628d67e89898b43b4895d947c240f4c8e12b6c9c61f45e",
     "generated/png/index.png": "987e53b6b0b6a00525f7bc04a77bf28b807e7dda26ec35fc137b0fb678ada5fc",
     "generated/png/stack.png": "4075805a6f0baf82e08c9b5ca732c0017f69b62c53aa12d96d86afc4b62f56b7",
-    "generated/site/404.html": "f77723148ebe9d174c5acd9d9e230376dba5966ba47ebf6748af44a9effea2fe",
-    "generated/site/index.html": "f77723148ebe9d174c5acd9d9e230376dba5966ba47ebf6748af44a9effea2fe"
+    "generated/site/404.html": "408cfc4b9f9c59c322eeef88c48078f3fae8ab13cfdc404099f728b78efee90c",
+    "generated/site/index.html": "408cfc4b9f9c59c322eeef88c48078f3fae8ab13cfdc404099f728b78efee90c"
   }
 }
