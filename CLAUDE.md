@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Source for gh.21stark.com, an Astro Starlight site. See `README.md` for the layout.
+Source for gh.evinced-infra.group, an Astro Starlight site. See `README.md` for the layout.
 
 ## Rules
 

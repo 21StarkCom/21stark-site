@@ -247,10 +247,10 @@
         "color": "c4-system"
       },
       "summary": {
-        "txt": "The privacy policies and the guides of the fleet, at gh.21stark.com."
+        "txt": "The privacy policies and the guides of the fleet, at gh.evinced-infra.group."
       },
       "description": {
-        "txt": "The public site gh.21stark.com: the privacy policy of each Huginn extension, which its Chrome Web Store listing links to, and the Huginn Chat guide. A page keeps its address, because a store listing links to it."
+        "txt": "The public site gh.evinced-infra.group: the privacy policy of each Huginn extension, which its Chrome Web Store listing links to, and the Huginn Chat guide. A page keeps its address, because a store listing links to it."
       },
       "title": "21Stark site",
       "kind": "softwareSystem",
@@ -263,7 +263,7 @@
         "icon": "tech:github"
       },
       "description": {
-        "txt": "Hosts the built site at gh.21stark.com and sends its pages to the browser."
+        "txt": "Hosts the built site at gh.evinced-infra.group and sends its pages to the browser."
       },
       "title": "GitHub Pages",
       "kind": "externalSystem",
@@ -724,7 +724,7 @@
           }
         ]
       },
-      "hash": "aZYV1ZP6HsksBuja_GVjX57s42dwWxeHWSwsJL2yRyE",
+      "hash": "ZAJ7UWpqYvJplQEXwRw12T4jal-anwXt-CE-9K43gUE",
       "bounds": {
         "x": 0,
         "y": 0,
@@ -930,7 +930,7 @@
             "size": "md"
           },
           "description": {
-            "txt": "The privacy policies and the guides of the fleet, at gh.21stark.com."
+            "txt": "The privacy policies and the guides of the fleet, at gh.evinced-infra.group."
           },
           "tags": [],
           "notation": "Software System",
@@ -966,7 +966,7 @@
             "size": "md"
           },
           "description": {
-            "txt": "Hosts the built site at gh.21stark.com and sends its pages to the browser."
+            "txt": "Hosts the built site at gh.evinced-infra.group and sends its pages to the browser."
           },
           "tags": [],
           "notation": "Software System (external)",
@@ -976,10 +976,10 @@
           "width": 320,
           "height": 180,
           "labelBBox": {
-            "x": 47,
-            "y": 47,
-            "width": 257,
-            "height": 83
+            "x": 55,
+            "y": 38,
+            "width": 240,
+            "height": 101
           }
         }
       ],
@@ -1339,7 +1339,7 @@
           }
         ]
       },
-      "hash": "RoteSzqev2THakokC_KLh1KoMPtzuROCS-GdEVmx3jA",
+      "hash": "UKl-3lKBtLGTGvtnsiH3N1ptZ1Fj6Pax_bZHHZpH-IM",
       "bounds": {
         "x": 0,
         "y": 0,
@@ -1472,7 +1472,7 @@
             "size": "md"
           },
           "description": {
-            "txt": "Hosts the built site at gh.21stark.com and sends its pages to the browser."
+            "txt": "Hosts the built site at gh.evinced-infra.group and sends its pages to the browser."
           },
           "tags": [],
           "notation": "Software System (external)",
@@ -1482,10 +1482,10 @@
           "width": 320,
           "height": 180,
           "labelBBox": {
-            "x": 47,
-            "y": 47,
-            "width": 257,
-            "height": 83
+            "x": 55,
+            "y": 38,
+            "width": 240,
+            "height": 101
           }
         },
         {
@@ -1592,7 +1592,7 @@
             "size": "md"
           },
           "description": {
-            "txt": "The privacy policies and the guides of the fleet, at gh.21stark.com."
+            "txt": "The privacy policies and the guides of the fleet, at gh.evinced-infra.group."
           },
           "tags": [],
           "notation": "Software System",
