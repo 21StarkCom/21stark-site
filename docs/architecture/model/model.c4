@@ -1,4 +1,4 @@
-// The model of the 21Stark site (gh.evinced-infra.group): the people who read it, the parts
+// The model of the 21Stark site (gh.21stark.com): the people who read it, the parts
 // that build and serve it, and the systems that link to it. The site is static: no
 // server of ours runs it, and its pages call no other system.
 
@@ -16,8 +16,8 @@ model {
   }
 
   stark-site = softwareSystem '21Stark site' {
-    summary 'The privacy policies and the guides of the fleet, at gh.evinced-infra.group.'
-    description 'The public site gh.evinced-infra.group: the privacy policy of each Huginn extension, which its Chrome Web Store listing links to, and the Huginn Chat guide. A page keeps its address, because a store listing links to it.'
+    summary 'The privacy policies and the guides of the fleet, at gh.21stark.com.'
+    description 'The public site gh.21stark.com: the privacy policy of each Huginn extension, which its Chrome Web Store listing links to, and the Huginn Chat guide. A page keeps its address, because a store listing links to it.'
 
     website = webApp 'Website' {
       technology 'Astro, Starlight, static HTML'
@@ -51,7 +51,7 @@ model {
   }
 
   githubPages = externalSystem 'GitHub Pages' {
-    description 'Hosts the built site at gh.evinced-infra.group and sends its pages to the browser.'
+    description 'Hosts the built site at gh.21stark.com and sends its pages to the browser.'
     icon tech:github
   }
 

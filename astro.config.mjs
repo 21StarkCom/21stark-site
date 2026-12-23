@@ -4,7 +4,7 @@ import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://gh.evinced-infra.group',
+	site: 'https://gh.21stark.com',
 	integrations: [
 		starlight({
 			title: '21Stark',
