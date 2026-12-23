@@ -1,6 +1,6 @@
-# gh.evinced-infra.group
+# gh.21stark.com
 
-Source for [gh.evinced-infra.group](https://gh.evinced-infra.group): policies and guides for the 21Stark fleet's products, starting
+Source for [gh.21stark.com](https://gh.21stark.com): policies and guides for the 21Stark fleet's products, starting
 with the privacy policies the Huginn extensions' Chrome Web Store listings link to.
 
 Built with [Astro Starlight](https://starlight.astro.build), on the same pattern as Evinced's marketplace-site.
