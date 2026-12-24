@@ -5,21 +5,20 @@ description: What Huginn Chat needs, how to connect it or install it for review,
 
 Huginn Chat is a Chrome extension with a chat in Chrome's side panel. You talk to an AI agent, Claude Code or Codex,
 about the tab you are on, and the agent can read that tab and act in it. Huginn Chat does this work through the
-Sleipnir app on your Mac: without the app, the chat cannot start, and the extension's popup says **No host**.
+Sleipnir app on your computer: without the app, the chat cannot start, and the extension's popup says **No host**.
 
 ## What you need
 
-- **A Mac.** The Sleipnir app runs on macOS only.
+- **A Mac with Apple silicon, or a Windows x64 computer.** The Sleipnir app does not run on Windows on ARM.
 - **Google Chrome**, version 125 or later.
 - **The Sleipnir app, with its native host.** The native host is the program Chrome starts to let Huginn Chat talk to
-  Sleipnir, through Chrome's native messaging. Sleipnir comes from 21Stark's private Homebrew tap, or from its
-  installer package. For access, write to
-  [contact@21stark.com](mailto:contact@21stark.com). The installer package for review is public: see
-  [Install for review](#install-for-review).
-- **Claude Code or Codex, signed in.** The chat runs the agent you pick on your Mac, under your own Anthropic or
+  Sleipnir, through Chrome's native messaging. On Windows it comes from 21Stark's public Scoop bucket: see
+  [Connect it on Windows](#connect-it-on-windows). On a Mac it comes from 21Stark's Homebrew tap, or from its
+  installer package. For help, write to [contact@21stark.com](mailto:contact@21stark.com).
+- **Claude Code or Codex, signed in.** The chat runs the agent you pick on your computer, under your own Anthropic or
   OpenAI account. Install the `claude` or `codex` command and sign in to it once in a terminal.
 
-## Connect it
+## Connect it on a Mac
 
 1. Install Sleipnir: `brew install 21StarkCom/tap/sleipnir`, or open the Sleipnir installer package.
 2. Run `slp huginn install` in a terminal. It registers Sleipnir's native host with Chrome on this Mac. The
@@ -28,6 +27,33 @@ Sleipnir app on your Mac: without the app, the chat cannot start, and the extens
 4. Open Huginn Chat from the toolbar. Its header says **Connected** once it reaches the Sleipnir app. If it says
    **No host**, press **Reconnect**; Huginn Chat also tries again every minute.
 5. Press **Open chat**, pick Claude Code or Codex, and write your message.
+
+## Connect it on Windows
+
+1. Open PowerShell as yourself, not as an administrator, and run these lines. The first three install
+   [Scoop](https://scoop.sh), a package manager for Windows, and Git, which Scoop needs. Skip what you already have.
+
+   ```powershell
+   Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+   irm get.scoop.sh | iex
+   scoop install git
+   scoop bucket add 21stark https://github.com/21StarkCom/homebrew-tap
+   scoop install 21stark/sleipnir
+   ```
+
+   The last line also registers Sleipnir's native host with Chrome for your Windows account.
+2. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
+3. Read the data notice and press **I understand**. Then open Huginn Chat from the toolbar. Its header shows a green
+   dot once it reaches the Sleipnir app. If it says **No host**, press **Reconnect**.
+4. Press **New chat**, pick Claude Code or Codex, and write your message. If Claude Code is not signed in, the panel
+   shows a **Sign in** button.
+
+To update Sleipnir, close Chrome, then run `scoop update sleipnir`. Scoop skips the update while Chrome runs
+Sleipnir's native host. Chrome updates Huginn Chat by itself.
+
+If you removed or moved Sleipnir, run `slp huginn install` to register the native host again.
+
+## Choose what the agent may do
 
 The chat's agent acts on a tab only through the actions you grant this installation. Run `slp huginn list` to see its
 installation ID, then grant the actions you want, for example every read:
@@ -38,8 +64,11 @@ slp huginn allow <installation id> 'read:*'
 
 ## Install for review
 
-To review Huginn Chat, install Sleipnir from its public installer package. The package is signed and notarized by
-Apple, and it runs on a Mac with Apple silicon only.
+To review Huginn Chat on Windows x64, follow [Connect it on Windows](#connect-it-on-windows): each download there is
+public, and no account is needed.
+
+To review it on a Mac with Apple silicon, install Sleipnir from its public installer package. The package is signed
+and notarized by Apple.
 
 - [Download the Sleipnir installer package for review (PKG, 56 MB)](https://github.com/21StarkCom/21stark-site/releases/download/sleipnir-review-0.78.0/Sleipnir-Review_0.78.0_darwin_arm64.pkg).
   The [sleipnir-review-0.78.0 release](https://github.com/21StarkCom/21stark-site/releases/tag/sleipnir-review-0.78.0)
@@ -56,9 +85,9 @@ Apple, and it runs on a Mac with Apple silicon only.
 
 Huginn Chat's popup then says **Connected**. Press **Open chat**, and the chat panel opens in Chrome's side panel.
 
-A chat needs your own Claude Code or Codex, installed and signed in on the Mac, as [What you need](#what-you-need)
+A chat needs your own Claude Code or Codex, installed and signed in on the computer, as [What you need](#what-you-need)
 says. The installer package has no agent account of its own. For a chat that acts on a tab, also grant actions, as
-the end of [Connect it](#connect-it) shows. The video in the Chrome Web Store listing shows a chat, and so do the
+[Choose what the agent may do](#choose-what-the-agent-may-do) shows. The video in the Chrome Web Store listing shows a chat, and so do the
 videos in [Watch it work](#watch-it-work).
 
 ## Watch it work
@@ -144,5 +173,5 @@ to run its own scripts in the page.
 
 What Huginn Chat reads, where it goes and what it keeps are in the
 [Huginn Chat privacy policy](/policies/huginn-chat/privacy/). In short: it sends what it reads to the Sleipnir app on
-your Mac and to the agent you chat with, which sends it to Anthropic or OpenAI under your own account. It sends
+your computer and to the agent you chat with, which sends it to Anthropic or OpenAI under your own account. It sends
 nothing to 21Stark or Evinced.

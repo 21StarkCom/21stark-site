@@ -3,7 +3,7 @@ title: Huginn Chat — Privacy Policy
 description: How the Huginn Chat Chrome extension handles information.
 ---
 
-_Last updated: November 4, 2026_
+_Last updated: December 24, 2026_
 
 ## 1. What Huginn Chat is
 
@@ -18,7 +18,7 @@ that profile's incognito windows when "Allow in Incognito" is turned on. It can 
 accessibility tree, take screenshots and PDFs, click, type, scroll, navigate, upload files into a page, track
 downloads, run scripts in a page, and run accessibility audits.
 
-Huginn Chat needs the Sleipnir app on the same Mac. The [Huginn Chat get-started guide](/guides/huginn-chat/) says
+Huginn Chat needs the Sleipnir app on the same computer, a Mac or a Windows computer. The [Huginn Chat get-started guide](/guides/huginn-chat/) says
 how to connect it.
 
 ## 2. What Huginn Chat reads
