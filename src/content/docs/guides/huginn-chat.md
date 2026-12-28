@@ -30,7 +30,8 @@ Sleipnir app on your computer: without the app, the chat cannot start, and the e
    [Choose what the agent may do](#choose-what-the-agent-may-do).
 7. Press **New chat**, pick Claude Code or Codex, and write your message.
 
-To update Sleipnir, download it again from the [install page](/install/sleipnir/), open the file, then restart Chrome.
+To update Sleipnir, download it again from the [install page](/install/sleipnir/), open the newest file, then restart
+Chrome.
 Chrome updates Huginn Chat by itself.
 
 ## Connect it on Windows
@@ -40,7 +41,8 @@ Chrome updates Huginn Chat by itself.
 2. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
 3. Read the data notice and press **I understand**. Then open Huginn Chat from the toolbar. It shows a green dot once
    it reaches the Sleipnir app. If it says **No host**, press **Reconnect**.
-4. Press **Choose what Huginn may do**, pick a choice, and press **Save**.
+4. Press **Choose what Huginn may do**, or open **Settings** and then **Grants**. Pick a choice, and press **Save**: see
+   [Choose what the agent may do](#choose-what-the-agent-may-do).
 5. Press **New chat**, pick Claude Code or Codex, and write your message. If Claude Code is not signed in, the panel
    shows a **Sign in** button.
 
@@ -54,7 +56,8 @@ page, under **Grants**. The gear in the toolbar popup opens it:
 - **Everything:** every action, closing tabs and actions added later included.
 
 Press **Save** to apply your choice. The switches below the choices turn single actions on or off. If your version shows
-no choices, use the switches: `read:*` is every read. Only you change a grant on this page: no agent reaches it.
+no choices, use the switches: `read:*` is every read. No agent reaches this page. A program that runs commands on your computer can still change grants with
+`slp huginn allow`, and a chat with **Full access** can run any command.
 
 ## Homebrew and Scoop
 
@@ -100,7 +103,8 @@ Its `.sha256` file is [beside it](https://github.com/21StarkCom/21stark-site/rel
 2. Open Chrome, with Huginn Chat installed from its Chrome Web Store item.
 3. Open Huginn Chat from the toolbar. Read the data notice and press **I understand**. A green dot then says that it
    is connected.
-4. Press **Choose what Huginn may do**, pick **Read and act**, and press **Save**.
+4. Press **Choose what Huginn may do**, or open **Settings** and then **Grants**. Pick **Read and act**, and press
+   **Save**. If your version shows no choices, turn on the switches `read:*`, `write:*` and `update:*`.
 5. Press **New chat**, and the chat panel opens in Chrome's side panel.
 
 To review it on Windows x64, follow [Connect it on Windows](#connect-it-on-windows): each download there is public,
