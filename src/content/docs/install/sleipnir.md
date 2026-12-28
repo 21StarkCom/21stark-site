@@ -16,6 +16,7 @@ Sleipnir runs on a Mac with Apple silicon (M1 or later). It does not run on an I
 1. Open the file **Sleipnir-macOS.pkg** from Chrome's downloads.
 2. Follow the installer. macOS asks for an administrator's password.
 3. Go back to Chrome and open **Huginn Chat**. It connects by itself within a minute.
+   If you updated an older Sleipnir, restart Chrome first.
 
 Then choose what Huginn may do: press **Choose what Huginn may do** in Huginn Chat, or open its **Settings** and then
 **Grants**. Until you choose, it refuses every action in your tabs.
@@ -31,8 +32,8 @@ Sleipnir runs on Windows x64. It has no installer file for Windows yet. Follow
 ## If it does not connect
 
 - Press **Reconnect** in Huginn Chat.
-- If macOS said that Sleipnir is already installed with Homebrew, you have the app. Press **Reconnect**, or see
-  [Homebrew and Scoop](/guides/huginn-chat/#homebrew-and-scoop).
+- If the installer says that Sleipnir is installed with Homebrew, you have the app, and Homebrew updates it. Run
+  `brew upgrade 21StarkCom/tap/sleipnir` in a terminal, then restart Chrome.
 - For help, write to [contact@21stark.com](mailto:contact@21stark.com).
 
 [Get started with Huginn Chat](/guides/huginn-chat/) says what the app does and what else a chat needs.

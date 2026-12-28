@@ -30,8 +30,8 @@ Sleipnir app on your computer: without the app, the chat cannot start, and the e
    [Choose what the agent may do](#choose-what-the-agent-may-do).
 7. Press **New chat**, pick Claude Code or Codex, and write your message.
 
-To update Sleipnir, download it again from the [install page](/install/sleipnir/) and open the file. Chrome updates
-Huginn Chat by itself.
+To update Sleipnir, download it again from the [install page](/install/sleipnir/), open the file, then restart Chrome.
+Chrome updates Huginn Chat by itself.
 
 ## Connect it on Windows
 
@@ -67,7 +67,8 @@ brew install 21StarkCom/tap/sleipnir
 slp huginn install
 ```
 
-The second line registers Sleipnir's native host with Chrome.
+The second line registers Sleipnir's native host with Chrome. To update Sleipnir, run
+`brew upgrade 21StarkCom/tap/sleipnir`, then restart Chrome.
 
 **Scoop, on Windows x64.** Open PowerShell as yourself, not as an administrator. The first three lines install
 [Scoop](https://scoop.sh), a package manager for Windows, and Git, which Scoop needs. Skip what you already have.
