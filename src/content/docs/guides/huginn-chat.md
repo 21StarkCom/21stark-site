@@ -12,83 +12,102 @@ Sleipnir app on your computer: without the app, the chat cannot start, and the e
 - **A Mac with Apple silicon, or a Windows x64 computer.** The Sleipnir app does not run on Windows on ARM.
 - **Google Chrome**, version 125 or later.
 - **The Sleipnir app, with its native host.** The native host is the program Chrome starts to let Huginn Chat talk to
-  Sleipnir, through Chrome's native messaging. On Windows it comes from 21Stark's public Scoop bucket: see
-  [Connect it on Windows](#connect-it-on-windows). On a Mac it comes from 21Stark's Homebrew tap, or from its
-  installer package. For help, write to [contact@21stark.com](mailto:contact@21stark.com).
+  Sleipnir, through Chrome's native messaging. [Install Sleipnir](/install/sleipnir/) gets you the app. For help, write to
+  [contact@21stark.com](mailto:contact@21stark.com).
 - **Claude Code or Codex, signed in.** The chat runs the agent you pick on your computer, under your own Anthropic or
   OpenAI account. Install the `claude` or `codex` command and sign in to it once in a terminal.
 
 ## Connect it on a Mac
 
-1. Install Sleipnir: `brew install 21StarkCom/tap/sleipnir`, or open the Sleipnir installer package.
-2. Run `slp huginn install` in a terminal. It registers Sleipnir's native host with Chrome on this Mac. The
-   installer package runs this step for you.
-3. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
-4. Open Huginn Chat from the toolbar. Its header says **Connected** once it reaches the Sleipnir app. If it says
-   **No host**, press **Reconnect**; Huginn Chat also tries again every minute.
-5. Press **Open chat**, pick Claude Code or Codex, and write your message.
+1. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
+2. Read the data notice and press **I understand**.
+3. Open Huginn Chat from the toolbar and press **Install Sleipnir**. The [install page](/install/sleipnir/) opens and
+   the download starts. If your version has no such button, open the [install page](/install/sleipnir/) yourself.
+4. Open the downloaded file and follow the installer. macOS asks for an administrator's password.
+5. Open Huginn Chat again. It shows a green dot once it reaches the Sleipnir app, within a minute. If it says
+   **No host**, press **Reconnect**.
+6. Press **Choose what Huginn may do**, pick a choice, and press **Save**: see
+   [Choose what the agent may do](#choose-what-the-agent-may-do).
+7. Press **New chat**, pick Claude Code or Codex, and write your message.
+
+To update Sleipnir, download it again from the [install page](/install/sleipnir/) and open the file. Chrome updates
+Huginn Chat by itself.
 
 ## Connect it on Windows
 
-1. Open PowerShell as yourself, not as an administrator, and run these lines. The first three install
-   [Scoop](https://scoop.sh), a package manager for Windows, and Git, which Scoop needs. Skip what you already have.
-
-   ```powershell
-   Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
-   irm get.scoop.sh | iex
-   scoop install git
-   scoop bucket add 21stark https://github.com/21StarkCom/homebrew-tap
-   scoop install 21stark/sleipnir
-   ```
-
-   The last line also registers Sleipnir's native host with Chrome for your Windows account.
+1. Install Sleipnir with Scoop: see [Homebrew and Scoop](#homebrew-and-scoop). Sleipnir has no installer file for
+   Windows yet.
 2. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
-3. Read the data notice and press **I understand**. Then open Huginn Chat from the toolbar. Its header shows a green
-   dot once it reaches the Sleipnir app. If it says **No host**, press **Reconnect**.
-4. Press **New chat**, pick Claude Code or Codex, and write your message. If Claude Code is not signed in, the panel
+3. Read the data notice and press **I understand**. Then open Huginn Chat from the toolbar. It shows a green dot once
+   it reaches the Sleipnir app. If it says **No host**, press **Reconnect**.
+4. Press **Choose what Huginn may do**, pick a choice, and press **Save**.
+5. Press **New chat**, pick Claude Code or Codex, and write your message. If Claude Code is not signed in, the panel
    shows a **Sign in** button.
-
-To update Sleipnir, close Chrome, then run `scoop update sleipnir`. Scoop skips the update while Chrome runs
-Sleipnir's native host. Chrome updates Huginn Chat by itself.
-
-If you removed or moved Sleipnir, run `slp huginn install` to register the native host again.
 
 ## Choose what the agent may do
 
-The chat's agent acts on a tab only through the actions you grant this installation. Run `slp huginn list` to see its
-installation ID, then grant the actions you want, for example every read:
+A new installation refuses every action in your tabs until you allow it. You choose on Huginn Chat's **Settings**
+page, under **Grants**. The gear in the toolbar popup opens it:
+
+- **Read only:** the agent reads your tabs and takes screenshots. It does not click, type or change a page.
+- **Read and act:** the agent also clicks, types, opens pages, uploads files and runs scripts in the page.
+- **Everything:** every action, closing tabs and actions added later included.
+
+Press **Save** to apply your choice. The switches below the choices turn single actions on or off. If your version shows
+no choices, use the switches: `read:*` is every read. Only you change a grant on this page: no agent reaches it.
+
+## Homebrew and Scoop
+
+These are other ways to install Sleipnir, for people who use a package manager. Each one runs in a terminal.
+
+**Homebrew, on a Mac with Apple silicon.** Do not use it beside the installer: each refuses the other.
 
 ```sh
-slp huginn allow <installation id> 'read:*'
+brew install 21StarkCom/tap/sleipnir
+slp huginn install
 ```
+
+The second line registers Sleipnir's native host with Chrome.
+
+**Scoop, on Windows x64.** Open PowerShell as yourself, not as an administrator. The first three lines install
+[Scoop](https://scoop.sh), a package manager for Windows, and Git, which Scoop needs. Skip what you already have.
+
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+irm get.scoop.sh | iex
+scoop install git
+scoop bucket add 21stark https://github.com/21StarkCom/homebrew-tap
+scoop install 21stark/sleipnir
+```
+
+The last line also registers Sleipnir's native host with Chrome for your Windows account. To update Sleipnir, close
+Chrome, then run `scoop update sleipnir`. Scoop skips the update while Chrome runs Sleipnir's native host.
+
+If you removed or moved Sleipnir, run `slp huginn install` to register the native host again.
+
+You can also change grants with a command: `slp huginn list` shows the installation ID, and
+`slp huginn allow <installation id> 'read:*'` allows every read.
 
 ## Install for review
 
-To review Huginn Chat on Windows x64, follow [Connect it on Windows](#connect-it-on-windows): each download there is
-public, and no account is needed.
-
-To review it on a Mac with Apple silicon, install Sleipnir from its public installer package. The package is signed
-and notarized by Apple.
-
-- [Download the Sleipnir installer package for review (PKG, 56 MB)](https://github.com/21StarkCom/21stark-site/releases/download/sleipnir-review-0.78.0/Sleipnir-Review_0.78.0_darwin_arm64.pkg).
-  The [sleipnir-review-0.78.0 release](https://github.com/21StarkCom/21stark-site/releases/tag/sleipnir-review-0.78.0)
-  also holds its `.sha256` file.
-- Its SHA-256 is `dd4166d9b0739da1bc715c7044e3ffa7d304120a15d7e6e083066266bbe3813f`. To check it, run
-  `shasum -a 256 ~/Downloads/Sleipnir-Review_0.78.0_darwin_arm64.pkg` in a terminal.
+To review Huginn Chat on a Mac with Apple silicon, install Sleipnir from its public installer package, which Apple
+notarized: [download the Sleipnir installer (PKG)](https://github.com/21StarkCom/21stark-site/releases/latest/download/Sleipnir-macOS.pkg).
+Its `.sha256` file is [beside it](https://github.com/21StarkCom/21stark-site/releases/latest/download/Sleipnir-macOS.pkg.sha256).
 
 1. Open the package, and finish the installer. It asks for an administrator's password, and it registers Sleipnir's
    native host with Chrome for you.
-2. When the installer finishes, it can open a **Set up Huginn** page, `chrome://extensions` and a Finder window. They
-   are for Huginn, a different extension. Huginn Chat does not need their steps, so you can close them.
-3. Open Chrome, with Huginn Chat installed from its Chrome Web Store item.
-4. Open Huginn Chat from the toolbar. Read the data notice and press **I understand**.
+2. Open Chrome, with Huginn Chat installed from its Chrome Web Store item.
+3. Open Huginn Chat from the toolbar. Read the data notice and press **I understand**. A green dot then says that it
+   is connected.
+4. Press **Choose what Huginn may do**, pick **Read and act**, and press **Save**.
+5. Press **New chat**, and the chat panel opens in Chrome's side panel.
 
-Huginn Chat's popup then says **Connected**. Press **Open chat**, and the chat panel opens in Chrome's side panel.
+To review it on Windows x64, follow [Connect it on Windows](#connect-it-on-windows): each download there is public,
+and no account is needed.
 
 A chat needs your own Claude Code or Codex, installed and signed in on the computer, as [What you need](#what-you-need)
-says. The installer package has no agent account of its own. For a chat that acts on a tab, also grant actions, as
-[Choose what the agent may do](#choose-what-the-agent-may-do) shows. The video in the Chrome Web Store listing shows a chat, and so do the
-videos in [Watch it work](#watch-it-work).
+says. The installer has no agent account of its own. The video in the Chrome Web Store listing shows a chat, and so do
+the videos in [Watch it work](#watch-it-work).
 
 ## Watch it work
 
@@ -139,7 +158,8 @@ In order, the video shows:
 
 - the agent as it reads the page, with its one grant;
 - Huginn's refusal of the agent's click, and the agent's answer, which names the grant that it needs;
-- the grant of one more action: `slp huginn allow <installation id> click`;
+- the grant of one more action, here with the command `slp huginn allow <installation id> click`. The **Grants**
+  switches in Settings do the same;
 - the agent's second try, which clicks the **Tickets** tab, and its answer.
 
 To watch it in another player, [download the grants video (MP4, 1.2 MB)](/videos/huginn-chat-grants.mp4).
