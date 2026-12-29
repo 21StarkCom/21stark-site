@@ -26,6 +26,9 @@ runs it under your account, and checks that the vendor signed the program. Nothi
   and address, to the AI agent you picked (Claude Code, Codex or Antigravity) on the same computer. That agent sends it
   to its provider under your own account with them: Claude Code to Anthropic, Codex to OpenAI, and Antigravity to
   Google. It can read the tab's content through Huginn while it answers. Those providers handle it under their own terms.
+- **Google Cloud, in a Gemini (cloud) chat.** This chat runs no agent on the computer. Huginn itself sends your messages,
+  and what it reads in the chat's tab, to Gemini on Google's Vertex AI, in a Google Cloud project of Evinced, with your
+  own Google sign-in. Only Evinced accounts that have access can use it.
 - **The agent's vendor, when you install an agent or sign in.** On Install, the Sleipnir app downloads the installer from
   the vendor's site: `claude.ai`, `chatgpt.com` or `antigravity.google`. On Sign in, the vendor's own sign-in page
   opens in a new tab, and you approve there. The agent itself keeps the sign-in.

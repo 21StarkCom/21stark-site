@@ -78,7 +78,7 @@ at:
 - **Websites the agent acts on.** Input typed into a page, and files uploaded into a page, go to that website, as
   they would if the person entered them.
 - **No 21Stark or Evinced server.** We, the publisher, run no server for Huginn Chat and receive no data from it.
-  The only `fetch` in Huginn Chat's code reads a file from its own package.
+  Each `fetch` in Huginn Chat's code reads a file from its own package.
 
 ## 4. Scripts in a page
 
