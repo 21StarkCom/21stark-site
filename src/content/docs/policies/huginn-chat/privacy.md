@@ -3,7 +3,7 @@ title: Huginn Chat — Privacy Policy
 description: How the Huginn Chat Chrome extension handles information.
 ---
 
-_Last updated: December 24, 2026_
+_Last updated: December 29, 2026_
 
 ## 1. What Huginn Chat is
 
@@ -11,8 +11,8 @@ Huginn Chat is a Chrome extension: Sleipnir Huginn's extension under a new name,
 is distributed through the Chrome Web Store as an Unlisted item, so it does not appear in the store's search and only
 people who have its link can install it.
 
-Its side panel is a chat with an AI agent about the current tab. The agent, Claude Code or Codex, runs on the same
-computer under the person's own account. Through Huginn Chat, that agent, the Sleipnir command-line tool, and other AI
+Its side panel is a chat with an AI agent about the current tab. The agent, Claude Code, Codex or Antigravity, runs on
+the same computer under the person's own account. Through Huginn Chat, that agent, the Sleipnir command-line tool, and other AI
 agents the person runs on the same computer can read and act on tabs in the Chrome profile it is installed in, and in
 that profile's incognito windows when "Allow in Incognito" is turned on. It can list tabs, read a page's text and
 accessibility tree, take screenshots and PDFs, click, type, scroll, navigate, upload files into a page, track
@@ -20,6 +20,11 @@ downloads, run scripts in a page, and run accessibility audits.
 
 Huginn Chat needs the Sleipnir app on the same computer, a Mac or a Windows computer. The [Huginn Chat get-started guide](/guides/huginn-chat/) says
 how to connect it.
+
+Huginn Chat can install an agent on the computer, only when the person asks. On its page "Set up an agent", the person
+presses Install on the card of Claude Code, Codex or Antigravity. The Sleipnir app then downloads the vendor's own
+installer from the vendor, runs it under the person's account, and checks that the vendor signed the program. Nothing
+installs by itself.
 
 ## 2. What Huginn Chat reads
 
@@ -37,6 +42,12 @@ at:
   password field included.
 - **Chat messages and attached files:** the messages the person writes in the side panel, the files they attach,
   paste or drop there, and, with each message, the current tab's title and address.
+- **The sign-in code of Claude Code:** when Claude Code's sign-in page shows a code, the person pastes it in the card of
+  the page "Set up an agent", or in the chat's sign-in card. Huginn Chat gives the code to the Sleipnir app once and
+  keeps no copy.
+- **The agents on the computer:** whether Claude Code, Codex and Antigravity are installed, their versions, whether each
+  one is signed in, and the sign-in method and plan of Claude Code. The page "Set up an agent" and the Settings page show
+  this.
 - **Downloads that an agent starts:** the downloaded file, its name and its address.
 - **Network requests, while the person records in the Network pane:** for the recorded tab and the tabs it opens,
   each request's method, address, query, request and response headers, cookies, status, content type, redirect
@@ -56,13 +67,18 @@ at:
   same computer that Chrome starts through Chrome's native messaging. Requests come from that host, and everything
   Huginn Chat reads goes back to it. The host starts the chat's agent and hands it each message and attached file.
 - **The chat's agent, under the person's own account.** A chat message, its attached files, and the current tab's
-  title and address go to the agent the person picked: Claude Code sends them to Anthropic, and Codex sends them to
-  OpenAI, under the person's own account with that provider. While it answers, the agent reads the tab through Huginn
-  Chat, and what it reads goes the same way. Those providers handle it under their own terms.
+  title and address go to the agent the person picked: Claude Code sends them to Anthropic, Codex sends them to OpenAI,
+  and Antigravity sends them to Google, under the person's own account with that provider. While it answers, the agent
+  reads the tab through Huginn Chat, and what it reads goes the same way. Those providers handle it under their own
+  terms.
+- **The agent's vendor, when the person installs an agent or signs in.** On Install, the Sleipnir app downloads the
+  installer from the vendor's site: `claude.ai`, `chatgpt.com` or `antigravity.google`. On Sign in, the vendor's own
+  sign-in page opens in a new tab, and the person approves there. The Sleipnir app gives a pasted sign-in code to Claude
+  Code, which uses it to sign in to Anthropic. The agent itself keeps the sign-in.
 - **Websites the agent acts on.** Input typed into a page, and files uploaded into a page, go to that website, as
   they would if the person entered them.
 - **No 21Stark or Evinced server.** We, the publisher, run no server for Huginn Chat and receive no data from it.
-  The only `fetch` in Huginn Chat's code reads a file from its own package.
+  Each `fetch` in Huginn Chat's code reads a file from its own package.
 
 ## 4. Scripts in a page
 
@@ -76,12 +92,16 @@ on do not use the debugger and show no bar.
 
 - **In Chrome's extension storage:** the installation's identity, the tab groups it created and its settings.
   Removing the extension from `chrome://extensions` deletes them.
-- **On the same computer, by the Sleipnir app:** the installation's grants and records; each chat's messages, its
-  attached files and the agent's own record of the session; saved recordings, which keep every value entered while
-  recording, passwords and one-time codes included; and copies of downloads, screenshots, network recordings, exports
-  and chat recordings. They are kept under `~/Documents/Huginn` and Sleipnir's own folder until the person deletes
-  them. Deleting a chat in the side panel deletes its messages, its files and the agent's record of it on the
-  computer.
+- **On the same computer, by the Sleipnir app:** the installation's grants and records; each chat's messages and its
+  attached files; saved recordings, which keep every value entered while recording, passwords and one-time codes
+  included; and copies of downloads, screenshots, network recordings, exports and chat recordings. They are kept under
+  `~/Documents/Huginn` and Sleipnir's own folder until the person deletes them.
+- **On the same computer, by the chat's agent:** the agent's own record of each chat, in that agent's own folder.
+  Deleting a chat in the side panel deletes its messages, its files and the agent's record of it on the computer. The
+  agent's record stays when a fork of the chat still needs it, or when Antigravity does not remove it, and the side
+  panel then says so.
+- **An agent that the person installed** stays on the computer, with its sign-in, until the person removes it. Removing
+  Huginn Chat or Sleipnir does not remove it.
 - **With the chat's agent and its provider:** chat conversations, under that agent's and that provider's own
   retention.
 - **With us:** nothing. Huginn Chat sends us no data, so we store none.
@@ -91,6 +111,8 @@ on do not use the debugger and show no bar.
 - A new installation can do nothing for the command line or an agent until the person grants it actions. A grant can
   name one action, or a whole kind of action at once (for example every read). The chat's agent acts on a tab only
   through those grants. Actions the person starts from Huginn Chat's own popup or side panel need no grant.
+- Huginn Chat starts an install only when the person presses Install on the page "Set up an agent", and the person can
+  cancel it there. It starts a sign-in only when the person presses Sign in, on that page or in the chat.
 - The person can stop the agent's turn, end a chat, or delete it from the side panel at any time.
 - What the Sleipnir app saved on the computer stays until the person deletes it.
 
