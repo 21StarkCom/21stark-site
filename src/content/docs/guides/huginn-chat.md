@@ -1,11 +1,12 @@
 ---
 title: Get started with Huginn Chat
-description: What Huginn Chat needs, how to connect it or install it for review, videos of what it does, and what Chrome's debugger bar means.
+description: What Huginn Chat needs, how to connect it, set up an agent or install it for review, videos of what it does, and what Chrome's debugger bar means.
 ---
 
-Huginn Chat is a Chrome extension with a chat in Chrome's side panel. You talk to an AI agent, Claude Code or Codex,
-about the tab you are on, and the agent can read that tab and act in it. Huginn Chat does this work through the
-Sleipnir app on your computer: without the app, the chat cannot start, and the extension's popup says **No host**.
+Huginn Chat is a Chrome extension with a chat in Chrome's side panel. You talk to an AI agent, Claude Code, Codex or
+Antigravity, about the tab you are on, and the agent can read that tab and act in it. Huginn Chat does this work
+through the Sleipnir app on your computer: without the app, the chat cannot start, and the extension's popup says
+**No host**.
 
 ## What you need
 
@@ -14,8 +15,9 @@ Sleipnir app on your computer: without the app, the chat cannot start, and the e
 - **The Sleipnir app, with its native host.** The native host is the program Chrome starts to let Huginn Chat talk to
   Sleipnir, through Chrome's native messaging. [Install Sleipnir](/install/sleipnir/) gets you the app. For help, write to
   [contact@21stark.com](mailto:contact@21stark.com).
-- **Claude Code or Codex, signed in.** The chat runs the agent you pick on your computer, under your own Anthropic or
-  OpenAI account. Install the `claude` or `codex` command and sign in to it once in a terminal.
+- **An agent, signed in: Claude Code, Codex or Antigravity.** The chat runs the agent you pick on your computer, under
+  your own Anthropic, OpenAI or Google account. You need one of the three. Huginn Chat's page **Set up an agent**
+  installs it and signs you in: see [Set up an agent](#set-up-an-agent).
 
 ## Connect it on a Mac
 
@@ -26,9 +28,12 @@ Sleipnir app on your computer: without the app, the chat cannot start, and the e
 4. Open the downloaded file and follow the installer. macOS asks for an administrator's password.
 5. Open Huginn Chat again. It shows a green dot once it reaches the Sleipnir app, within a minute. If it says
    **No host**, press **Reconnect**.
-6. Press **Choose what Huginn may do**, pick a choice, and press **Save**: see
+6. If this computer has no agent, the tab of the data notice becomes the page **Set up an agent**. Press **Install** on
+   the card of Claude Code, Codex or Antigravity. Then press **Sign in**, and approve on the page that opens: see
+   [Set up an agent](#set-up-an-agent).
+7. Open Huginn Chat from the toolbar. Press **Choose what Huginn may do**, pick a choice, and press **Save**: see
    [Choose what the agent may do](#choose-what-the-agent-may-do).
-7. Press **New chat**, pick Claude Code or Codex, and write your message.
+8. Press **New chat**, pick a model of your agent, and write your message.
 
 To update Sleipnir, download it again from the [install page](/install/sleipnir/), open the newest file, then restart
 Chrome.
@@ -41,10 +46,45 @@ Chrome updates Huginn Chat by itself.
 2. Install Huginn Chat from its Chrome Web Store link, and pin it to the toolbar.
 3. Read the data notice and press **I understand**. Then open Huginn Chat from the toolbar. It shows a green dot once
    it reaches the Sleipnir app. If it says **No host**, press **Reconnect**.
-4. Press **Choose what Huginn may do**, or open **Settings** and then **Grants**. Pick a choice, and press **Save**: see
-   [Choose what the agent may do](#choose-what-the-agent-may-do).
-5. Press **New chat**, pick Claude Code or Codex, and write your message. If Claude Code is not signed in, the panel
-   shows a **Sign in** button.
+4. If this computer has no agent, the tab of the data notice becomes the page **Set up an agent**. Press **Install** on
+   the card of Claude Code, Codex or Antigravity. Then press **Sign in**, and approve on the page that opens. If Claude
+   Code's page shows a code, paste it in the card and press **Send code**: see [Set up an agent](#set-up-an-agent).
+5. Open Huginn Chat from the toolbar. Press **Choose what Huginn may do**, or open **Settings** and then **Grants**. Pick
+   a choice, and press **Save**: see [Choose what the agent may do](#choose-what-the-agent-may-do).
+6. Press **New chat**, pick a model of your agent, and write your message.
+
+## Set up an agent
+
+A chat runs an AI agent on your computer. Huginn Chat's page **Set up an agent** installs one and signs you in. It has a
+card for each agent: Claude Code from Anthropic, Codex from OpenAI, and Antigravity from Google. Each card says which plan
+or account the agent needs.
+
+The page opens from three places:
+
+- **After the data notice:** you press **I understand**, and Huginn Chat finds no agent on this computer. The tab of the
+  notice then becomes the page, as soon as Huginn Chat reaches the Sleipnir app.
+- **In a chat with no agent:** the chat panel says that a chat needs an agent. Press **Set up an agent** there.
+- **In Settings:** open **Settings** and then **Chat**, and press **Set up an agent**. Use this to add another agent.
+
+On the card of the agent that you want:
+
+1. Press **Install**. The Sleipnir app downloads the vendor's own installer from the vendor and runs it under your
+   account. Then it checks that the vendor signed the program. No step asks for an administrator's password. If the
+   agent is on this computer already, the card shows its version and has no **Install** button.
+2. Press **Sign in**. The vendor's own sign-in page opens in a new tab. Approve there with your own account, and the card
+   goes on by itself. If Claude Code's page shows a code, as it does on Windows, paste the code in the card and press
+   **Send code**. After you sign in to Codex, close the tab **Sign into Codex**: its address holds a sign-in token.
+3. The card now says **Ready**. Press **Start a chat**, or first
+   [choose what the agent may do](#choose-what-the-agent-may-do).
+
+Nothing installs until you press **Install**. If a step fails, the card says why and shows **Try again**.
+
+If the page says **Update Sleipnir first**, update Sleipnir in the same way that you installed it, then restart Chrome.
+If your version of Huginn Chat has no such page, Chrome has not updated Huginn Chat yet. For help, write to
+[contact@21stark.com](mailto:contact@21stark.com).
+
+After an update, Huginn Chat can show the data notice again, because the notice changed. Huginn Chat then waits until you
+press **I understand** once more.
 
 ## Choose what the agent may do
 
@@ -110,9 +150,11 @@ Its `.sha256` file is [beside it](https://github.com/21StarkCom/21stark-site/rel
 To review it on Windows x64, follow [Connect it on Windows](#connect-it-on-windows): each download there is public,
 and no account is needed.
 
-A chat needs your own Claude Code or Codex, installed and signed in on the computer, as [What you need](#what-you-need)
-says. The installer has no agent account of its own. The video in the Chrome Web Store listing shows a chat, and so do
-the videos in [Watch it work](#watch-it-work).
+A chat needs an agent: Claude Code, Codex or Antigravity. If the computer has none, install one from Huginn Chat's page
+**Set up an agent**, which opens in the tab of the data notice, or from **Settings** and then **Chat**. Press
+**Install** on a card, then **Sign in**, and approve with your own account: see [Set up an agent](#set-up-an-agent).
+Neither Sleipnir nor Huginn Chat has an agent account to give you. The video in the Chrome Web Store listing shows a
+chat, and so do the videos in [Watch it work](#watch-it-work).
 
 ## Watch it work
 
@@ -122,19 +164,19 @@ under each video says what it shows. A long chat plays faster than real time, an
 
 ### Read a page, click and check it
 
-This 55-second video shows the whole start: the data notice, **Open chat**, and one chat.
+This 49-second video shows the whole start: the data notice, **New chat**, and one chat.
 
 <video controls preload="metadata" width="1280" height="800" src="/videos/huginn-chat.mp4"></video>
 
 In order, the video shows:
 
 - the data notice, and the **I understand** button;
-- **Open chat**, and the start of a chat;
+- **New chat** in the toolbar popup, and the start of a chat;
 - the agent as it reads the page and clicks a link;
 - one script that the agent runs in the page (`evaluate`), and one accessibility check (`audit`);
 - the agent's answer, and the script that it ran.
 
-To watch it in another player, [download the Huginn Chat video (MP4, 1.5 MB)](/videos/huginn-chat.mp4).
+To watch it in another player, [download the Huginn Chat video (MP4, 1.3 MB)](/videos/huginn-chat.mp4).
 
 ### Fill in a form, and stop before Submit
 
@@ -198,5 +240,5 @@ to run its own scripts in the page.
 
 What Huginn Chat reads, where it goes and what it keeps are in the
 [Huginn Chat privacy policy](/policies/huginn-chat/privacy/). In short: it sends what it reads to the Sleipnir app on
-your computer and to the agent you chat with, which sends it to Anthropic or OpenAI under your own account. It sends
-nothing to 21Stark or Evinced.
+your computer and to the agent you chat with, under your own account: Claude Code sends it to Anthropic, Codex sends it
+to OpenAI, and Antigravity sends it to Google. It sends nothing to 21Stark or Evinced.
