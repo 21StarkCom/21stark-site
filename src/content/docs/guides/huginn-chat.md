@@ -8,6 +8,8 @@ Antigravity, about the tab you are on, and the agent can read that tab and act i
 through the Sleipnir app on your computer: without the app, the chat cannot start, and the extension's popup says
 **No host**.
 
+The [illustrated manual](/guides/huginn-manual/) shows how to use [Claude Desktop and Claude Code](/guides/huginn-manual/claude/), [save rows as CSV](/guides/huginn-manual/harvest/), or [compare two models](/guides/huginn-manual/models/). You can also [download the manual as a PDF](/huginn-manual/Sleipnir-and-Huginn.pdf).
+
 ## What you need
 
 - **A Mac with Apple silicon, or a Windows x64 computer.** The Sleipnir app does not run on Windows on ARM.

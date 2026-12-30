@@ -38,6 +38,7 @@ export default defineConfig({
 					label: 'Guides',
 					items: [
 						{ label: 'Get started with Huginn Chat', slug: 'guides/huginn-chat' },
+						{ label: 'Illustrated manual', items: [{ autogenerate: { directory: 'guides/huginn-manual' } }] },
 						{ label: 'Install Sleipnir', slug: 'install/sleipnir' },
 					],
 				},

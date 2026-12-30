@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pickup orders</title>
+  <style>
+    body { margin: 0; background: #f1f3f3; font: 17px/1.55 system-ui; color: #142f35; }
+    main { margin: 6vh auto; width: min(640px, 90%); }
+    small { color: #24625e; font-weight: 650; letter-spacing: .12em; }
+    h1 { font-size: 36px; letter-spacing: -.035em; margin: .25em 0 .1em; }
+    p { margin: 0 0 24px; }
+    section { padding: 0 28px; border-radius: 15px; border: 1px solid #cfdad7; background: white; }
+    article { padding: 22px 0; border-top: 1px solid #dae1df; }
+    article:first-child { border: 0; }
+    span { float: right; font-size: 14px; color: #15574c; background: #dcf4ea; border-radius: 6px; padding: 3px 9px; }
+    summary { cursor: pointer; color: #2057a1; text-decoration: underline; text-underline-offset: 3px; margin-top: 5px; }
+    details p { background: #f4f6fa; border-radius: 7px; padding: 12px 16px; margin: 12px 0 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <small>LAKE STREET BOOKS &nbsp; / &nbsp; SAMPLE DATA</small>
+    <h1>Pickup orders</h1>
+    <p>Check the collection desk before you leave.</p>
+    <section aria-label="Orders">
+      <article>
+        <span>Ready</span><strong>Order 104 · Field guides</strong>
+        <details><summary>Pickup for 104</summary><p>North desk · Shelf 3</p></details>
+      </article>
+      <article>
+        <span>Ready</span><strong>Order 105 · Travel journals</strong>
+        <details><summary>Pickup for 105</summary><p>South desk · Shelf 7</p></details>
+      </article>
+      <article>
+        <span>Ready</span><strong>Order 106 · City maps</strong>
+        <details><summary>Pickup for 106</summary><p>North desk · Shelf 1</p></details>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
