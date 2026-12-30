@@ -79,15 +79,35 @@ By default, MCP requires `confirm: true` for changes and credential entry. Check
 
 Use MCP options for the full configuration. Remove the server entry and restart the client to disconnect it. Revoke temporary grants separately.
 
+## Share one title
+
+On a Mac with the bridge bundle, open Example Domain in Chrome. Run the bridge’s `status` command to find the installation ID. Use a tab ID that you already know. From the bundle folder, replace `MY_BROWSER_ID` and the example tab number.
+
+```sh
+bun --no-env-file --config=/dev/null apps/huginn-bridge/bin/huginn-bridge.mjs title-once \
+  --huginn MY_BROWSER_ID \
+  --input '{"client":"Claude Code","tab":12,"url":"https://example.com/"}'
+```
+
+1. Open **Agent connection**. Check the site, tab number and displayed title. The client supplies its own name.
+2. Choose **Allow once** to return only the displayed title. Choose **Decline** to share nothing.
+3. Check the result for **Example Domain**. The connection ends after this decision. There is no session to disconnect.
+
 ## Approve one bridge session
 
-A bridge session uses the actions, tabs and sites you approve for that connection. It has a separate permission list. Start with the one-title exercise.
+Use a session when the client needs several actions. A session has its own permission list. For a read-only example, open [Example Domain](https://example.com/). From the bridge bundle folder, run this command.
 
-1. Check **Agent connection** in the intended browser.
-2. Verify the client, tab, site and requested actions.
-3. Reject an unexpected request. For a title check, approve only the read you need.
-4. Check the returned title. A changed or closed tab can give `WRONG_TARGET`. Select the right tab before reconnecting.
-5. Choose **Disconnect** when finished. Check that the connection has ended.
+```sh
+bun --no-env-file --config=/dev/null apps/huginn-bridge/bin/huginn-bridge.mjs session \
+  --url 'https://example.com/' --grants read
+```
+
+1. Open **Agent connection** in the intended browser.
+2. Check the client, tab and site. Reject an unexpected request.
+3. Check that only **Read the page text** is on. Choose **Allow**.
+4. In the same terminal, enter `{"id":"page","action":"read"}` on one line.
+5. Check the result for **Example Domain**. If you see `WRONG_TARGET`, check the tab and address again.
+6. Choose **Disconnect** when finished. Check that the connection has ended.
 
 For [Drive](/guides/huginn-manual/drive/), use the full host. Pair the terminal conversation only after you check the provider, session ID and start time. The provider can see the pairing request and reply.
 

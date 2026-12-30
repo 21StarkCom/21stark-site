@@ -9,7 +9,7 @@ The bookshop has three pickup orders. Find the shelf for order **105**. Then let
 
 ## Open the practice page
 
-Download [pickup.html](/huginn-manual/pickup.html). In the repository, use **Download raw file**. The sample contains three fictional orders and no scripts. You can open the file directly to read it. For recording and replay, serve it over local HTTP.
+Download <a href="/huginn-manual/pickup.html" download="pickup.html">pickup.html</a>. If a browser opens the page, use **Save page as**. Choose **Webpage, HTML only**. Keep the name `pickup.html`. The sample contains three fictional orders and no scripts. You can open the file directly to read it. For recording and replay, serve it over local HTTP.
 
 1. Open a terminal in the folder with `pickup.html`.
 2. Run the block for your system with Bun on your path.

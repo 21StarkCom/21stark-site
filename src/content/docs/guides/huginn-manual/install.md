@@ -98,9 +98,11 @@ Run `huginn list` or `slp huginn list`. Look for `online`, the browser label, th
 | Installation | Update | Remove |
 | --- | --- | --- |
 | Homebrew | `brew upgrade 21StarkCom/tap/sleipnir` | `brew uninstall 21StarkCom/tap/sleipnir` |
-| Mac package | Run the newer package. | Follow the package removal steps. |
+| Mac package | Run the newer package. | Run `sudo /usr/local/sleipnir/opt/sleipnir/uninstall.sh` in Terminal. |
 | Scoop | Close Chrome first. Run `scoop update sleipnir`. | `scoop uninstall sleipnir` leaves the profile data. |
 | Chrome extension | Chrome updates store copies. For unpacked copies, check **Settings → Updates**. | In `chrome://extensions`, choose **Remove** for the intended extension in that profile. |
+
+The Mac package uninstaller removes the commands and native host registrations. It keeps your browser profiles and saved work in `~/Documents/Huginn`. Remove the disconnected extension separately.
 
 Save your work before reloading. Check `huginn list` again after an update. If it says `STALE`, follow [the recovery steps](/guides/huginn-manual/help/#connection-and-updates). Removal of the extension loses its installation identity. A new copy needs new grants. Review saved files and offline records separately.
 
